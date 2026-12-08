@@ -5,3 +5,6 @@
 # Python 快取
 __pycache__/
 *.py[cod]
+
+# macOS 系統檔案（包含子目錄）
+.DS_Store
