@@ -1,0 +1,7 @@
+# Codex Hook 稽核日誌與安全隔離目錄
+.codex/hooks/audit.log*
+.codex_trash/
+
+# Python 快取
+__pycache__/
+*.py[cod]

@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^(Bash|apply_patch|Edit|Write)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --no-project --quiet \"$(git rev-parse --show-toplevel)/.codex/hooks/guard_delete.py\"",
+            "statusMessage": "執行安全檢查 (uv)：驗證指令與受保護路徑..."
+          }
+        ]
+      }
+    ]
+  }
+}
